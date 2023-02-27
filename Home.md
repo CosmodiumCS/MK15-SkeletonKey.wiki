@@ -1,6 +1,6 @@
 Welcome to the SkeletonKey wiki!
 
-# Unsupported Items
+# Installation
 
 ## Unsupported Distros
 
